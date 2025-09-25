@@ -2,18 +2,10 @@
 
 name: Build
 
-on:
-  push:
-    branches:
-      - main
-      - release
-  pull_request:
-    branches:
-      - main
-
+on: push
 jobs:
   ci:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     strategy:
       matrix:
         node-version: [22]
